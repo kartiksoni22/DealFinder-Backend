@@ -1,5 +1,6 @@
 fastapi
 uvicorn
-duckduckgo-search
-groq
+requests
+openai
+beautifulsoup4
 python-dotenv
